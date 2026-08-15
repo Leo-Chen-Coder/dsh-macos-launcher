@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+*.pid
+*.swp
+*~
+
+# Local DSH runtime state, if redirected into the repository.
+.dsh/
